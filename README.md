@@ -1,6 +1,6 @@
 # Téléchargements f-buisson
 
-Les installeurs Windows **certifiés** des logiciels f-buisson, et rien d'autre : ce dépôt ne contient ni code source, ni données, ni configuration.
+Les installeurs Windows **publiés** par f-buisson, et rien d'autre : ce dépôt ne contient ni code source, ni données, ni configuration.
 
 - Site officiel, offres et conditions générales : <https://f-buisson.com>
 - Chaque installeur est annoncé sur le site avec sa taille et son empreinte SHA-256. **Le site fait foi** : comparez l'empreinte du fichier reçu avant de l'ouvrir.
@@ -12,7 +12,7 @@ Choisissez votre logiciel et vérifiez les conditions de la version distribuée 
 Dans PowerShell, depuis le dossier du téléchargement :
 
 ```powershell
-Get-FileHash .\PlanCaisse-Setup-9.4.0.exe -Algorithm SHA256
+Get-FileHash .\PlanCaisse-Setup-9.4.2.exe -Algorithm SHA256
 ```
 
 L'empreinte affichée doit être exactement celle du site et des notes de la version.
@@ -29,7 +29,7 @@ L'utilisation des logiciels est soumise aux conditions générales publiées sur
 
 ## f-buisson downloads (English)
 
-Certified Windows installers for f-buisson software, and nothing else: no source code, no data, no configuration.
+Published Windows installers for f-buisson software, and nothing else: no source code, no data, no configuration.
 
 Choose your product and check the current download terms: [PlanCaisse](https://f-buisson.com/en/plancaisse), [PlanFlux](https://f-buisson.com/en/planflux) or [Alertarif](https://f-buisson.com/en/alertarif). Community editions are in preparation.
 
